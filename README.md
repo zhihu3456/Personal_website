@@ -26,14 +26,10 @@ Run `npm run check` and `npm run build` after changes. The generated `dist/` dir
 
 ## Content provenance
 
-Biographical facts, academic history, selected publications, author order, DOI links, and profile URLs come from the academic CV supplied by Zhihu Xu. The 63 publications, 764 citations, h-index 16, and i10-index 21 are CV-reported Google Scholar metrics as of 29 September 2026, not live metrics. The portrait was supplied at the outdoor photograph supplied by Zhihu Xu on 27 November 2026. The abstract radial illustration is generated locally and represents no measured dataset. No reference-site text or assets are reused.
+Biographical facts, academic history, selected publications, author order, DOI links, and profile URLs come from the academic CV supplied by Zhihu Xu. The 63 publications, 764 citations, h-index 16, and i10-index 21 are CV-reported Google Scholar metrics as of 29 September 2026, not live metrics. The outdoor portrait was supplied by Zhihu Xu on 27 November 2026. The abstract radial illustration is generated locally and represents no measured dataset. No reference-site text or assets are reused.
 
 The Nature Health paper has no DOI in the supplied CV, so no DOI is guessed. Publication titles remain in their original English when switching to Chinese.
 
 ## GitHub Pages
 
-The included Actions workflow builds and deploys `dist/`. After pushing this project to your GitHub repository, select **Settings → Pages → Source → GitHub Actions**. The workflow deploys on pushes to `main` or manual dispatch. Relative asset and navigation URLs support both a user site and a project site. The GitHub repository itself is not created or connected by this project.
-
-## Private preview hosting
-
-`.openai/hosting.json` records the private Sites project. The access audience is controlled separately in Sites. A private preview is not a publicly accessible academic homepage.
+The included Actions workflow builds and deploys `dist/`. After pushing this project to your GitHub repository, select **Settings → Pages → Source → GitHub Actions**. The workflow deploys on pushes to `main` or manual dispatch. Relative asset and navigation URLs support both a user site and a project site. The source repository is https://github.com/zhihu3456/Personal_website.
