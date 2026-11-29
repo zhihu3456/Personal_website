@@ -48,9 +48,13 @@ function experience(t) {return `<div class="timeline"><article><span class="time
 function sourceLink(key, label) {
  return `<a href="${sources[key]}" ${external}>${escapeHTML(label)}</a>`;
 }
+function reportCitations(lang) {
+ const e = engagementCopy[lang];
+ return `<div class="report-citations" id="report-citations"><p class="eyebrow">${e.reportCitations}</p><div class="engagement-entries"><article class="engagement-entry"><h3>${e.nswTitle}</h3><p>${e.nswText}</p><ul class="source-links"><li>${sourceLink('nswHeatReport',e.nswLabel)}</li></ul></article><article class="engagement-entry"><h3>${e.electranetTitle}</h3><p>${e.electranetText}</p><ul class="source-links"><li>${sourceLink('electranetReport',e.electranetLabel)}</li></ul></article></div></div>`;
+}
 function engagement(lang) {
  const e = engagementCopy[lang];
- return `<section class="detail-section engagement-section" id="engagement"><p class="eyebrow">${e.eyebrow}</p><h2>${e.title}</h2><p class="engagement-lead">${e.lead}</p><div class="engagement-entries"><article class="engagement-entry"><h3>${e.heatTitle}</h3><p>${e.heatCoverage}</p><p>${e.heatContext}</p><p>${e.youthText}</p><ul class="source-links"><li>${sourceLink('guardian',e.guardianLabel)}</li><li>${sourceLink('youthStatement',e.youthLabel)}</li></ul></article><article class="engagement-entry"><h3>${e.eqhiTitle}</h3><p>${e.eqhiText}</p><p>${e.eqhiMonitor}</p><ul class="source-links"><li>${sourceLink('abc',e.abcLabel)}</li><li>${sourceLink('mediaMonitor',e.monitorLabel)}</li><li>${sourceLink('phys',e.physLabel)}</li><li>${sourceLink('tasmania',e.tasLabel)}</li></ul></article></div></section>`;
+ return `<section class="detail-section engagement-section" id="engagement"><p class="eyebrow">${e.eyebrow}</p><h2>${e.title}</h2><p class="engagement-lead">${e.lead}</p>${reportCitations(lang)}<p class="eyebrow engagement-subheading">${e.mediaTitle}</p><div class="engagement-entries"><article class="engagement-entry"><h3>${e.heatTitle}</h3><p>${e.heatCoverage}</p><p>${e.heatContext}</p><p>${e.youthText}</p><ul class="source-links"><li>${sourceLink('guardian',e.guardianLabel)}</li><li>${sourceLink('youthStatement',e.youthLabel)}</li></ul></article><article class="engagement-entry"><h3>${e.eqhiTitle}</h3><p>${e.eqhiText}</p><p>${e.eqhiMonitor}</p><ul class="source-links"><li>${sourceLink('abc',e.abcLabel)}</li><li>${sourceLink('mediaMonitor',e.monitorLabel)}</li><li>${sourceLink('phys',e.physLabel)}</li><li>${sourceLink('tasmania',e.tasLabel)}</li></ul></article></div></section>`;
 }
 function openResearch(lang) {
  const e = engagementCopy[lang];
@@ -58,7 +62,7 @@ function openResearch(lang) {
 }
 function engagementPreview(lang, researchUrl) {
  const e = engagementCopy[lang];
- return `<section class="wrap engagement-preview" aria-labelledby="engagement-preview-heading"><div class="section-heading"><div><p class="eyebrow">${e.eyebrow}</p><h2 id="engagement-preview-heading">${e.title}</h2></div><a class="underlined small" href="${researchUrl}#engagement">${e.details}</a></div><div class="engagement-highlights"><article><h3>${e.heatTitle}</h3><p>${e.heatSummary}</p></article><article><h3>${e.eqhiTitle}</h3><p>${e.eqhiSummary}</p></article><article><h3><a href="${researchUrl}#open-research">${e.openTitle}</a></h3><p>${e.codeSummary}</p></article></div></section>`;
+ return `<section class="wrap engagement-preview" aria-labelledby="engagement-preview-heading"><div class="section-heading"><div><p class="eyebrow">${e.eyebrow}</p><h2 id="engagement-preview-heading">${e.title}</h2></div><a class="underlined small" href="${researchUrl}#engagement">${e.details}</a></div><div class="engagement-highlights"><article><h3><a href="${researchUrl}#report-citations">${e.nswTitle}</a></h3><p>${e.nswSummary}</p></article><article><h3><a href="${researchUrl}#report-citations">${e.electranetTitle}</a></h3><p>${e.electranetSummary}</p></article><article><h3><a href="${researchUrl}#open-research">${e.openTitle}</a></h3><p>${e.codeSummary}</p></article></div></section>`;
 }
 export function renderPage(page='home',lang='en') {
  const t = copy[lang] || copy.en;

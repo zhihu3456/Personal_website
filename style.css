@@ -20,3 +20,4 @@
 @media(max-width:800px){.engagement-highlights{grid-template-columns:1fr;gap:24px}.engagement-preview{padding-bottom:50px}.engagement-highlights article{max-width:650px}}
 @media(max-width:600px){.engagement-entry{padding-left:16px}.engagement-entry h3{font-size:1.05rem}.code-resource{padding:20px}.engagement-preview .section-heading h2{font-size:1.55rem}}
 @media print{.engagement-entry,.code-resource{break-inside:avoid}.engagement-entry p,.funding-description,.code-resource p{font-size:10pt}.source-links a,.code-resource>a{font-size:9pt}.engagement-highlights{display:block}.engagement-highlights article+article{margin-top:16px}}
+.report-citations{margin:30px 0 36px}.report-citations>.eyebrow{margin-bottom:20px}.engagement-subheading{margin:36px 0 20px}
