@@ -17,6 +17,7 @@ Open http://127.0.0.1:4173. Rebuild after editing source files, then reload the 
 
 - `data.mjs`: biography, bilingual text, profiles, publications, and dated citation metrics.
 - `render.mjs`: page templates.
+- `engagement.mjs`: bilingual research coverage, youth statement citation, scholarship support, and open analysis code links, verified on 30 November 2026.
 - `style.css`: visual design and responsive layouts.
 - `app.js`: language switch, publication filters, citation copying, and mobile navigation.
 - `assets/portrait.jpg`: supplied portrait, displayed with CSS cropping.

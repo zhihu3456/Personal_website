@@ -2,7 +2,7 @@ import { mkdir, copyFile, writeFile, readdir } from 'node:fs/promises';
 import { renderPage, pages } from './render.mjs';
 import { copy } from './data.mjs';
 await mkdir('dist/assets', {recursive:true});
-for(const name of ['style.css','app.js','render.mjs','data.mjs','favicon.svg']) await copyFile(name,`dist/${name}`);
+for(const name of ['style.css','app.js','render.mjs','data.mjs','engagement.mjs','favicon.svg']) await copyFile(name,`dist/${name}`);
 for(const name of await readdir('assets')) await copyFile(`assets/${name}`,`dist/assets/${name}`);
 for(const page of pages) {
  const base = page==='home'?'./':'../';

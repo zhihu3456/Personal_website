@@ -13,6 +13,11 @@ function render() {
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   document.title = `${page === 'home' ? 'Zhihu Xu' : copy[lang][page] + ' — Zhihu Xu'} | ${lang === 'en' ? 'Environmental Epidemiology' : '环境流行病学'}`;
   app.innerHTML = renderPage(page, lang);
+  // Restore fragment navigation after replacing the translated page content.
+  const fragment = location.hash.slice(1);
+  if (fragment) {
+    try { document.getElementById(decodeURIComponent(fragment))?.scrollIntoView({ behavior: 'instant', block: 'start' }); } catch {}
+  }
 }
 if (lang !== 'en') render();
 
@@ -38,7 +43,7 @@ app.addEventListener('click', async event => {
     lang = lang === 'en' ? 'zh' : 'en';
     try { localStorage.setItem('academic-language', lang); } catch {}
     render();
-    document.querySelector('.language-switch').focus();
+    document.querySelector('.language-switch').focus({ preventScroll: true });
   }
   if (target.matches('.mobile-menu')) {
     const open = target.getAttribute('aria-expanded') !== 'true';
