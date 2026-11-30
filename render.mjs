@@ -52,9 +52,13 @@ function reportCitations(lang) {
  const e = engagementCopy[lang];
  return `<div class="report-citations" id="report-citations"><p class="eyebrow">${e.reportCitations}</p><div class="engagement-entries"><article class="engagement-entry"><h3>${e.nswTitle}</h3><p>${e.nswText}</p><ul class="source-links"><li>${sourceLink('nswHeatReport',e.nswLabel)}</li></ul></article><article class="engagement-entry"><h3>${e.electranetTitle}</h3><p>${e.electranetText}</p><ul class="source-links"><li>${sourceLink('electranetReport',e.electranetLabel)}</li></ul></article></div></div>`;
 }
+function primaryCareTraining(lang) {
+ const e = engagementCopy[lang];
+ return `<article class="engagement-entry" id="primary-care-training"><h3>${e.trainingTitle}</h3><p>${e.trainingText}</p><ul class="source-links"><li>${sourceLink('primaryCareSlides',e.trainingSlidesLabel)}</li><li>${sourceLink('primaryCareEvent',e.trainingEventLabel)}</li></ul></article>`;
+}
 function engagement(lang) {
  const e = engagementCopy[lang];
- return `<section class="detail-section engagement-section" id="engagement"><p class="eyebrow">${e.eyebrow}</p><h2>${e.title}</h2><p class="engagement-lead">${e.lead}</p>${reportCitations(lang)}<p class="eyebrow engagement-subheading">${e.mediaTitle}</p><div class="engagement-entries"><article class="engagement-entry"><h3>${e.heatTitle}</h3><p>${e.heatCoverage}</p><p>${e.heatContext}</p><p>${e.youthText}</p><ul class="source-links"><li>${sourceLink('guardian',e.guardianLabel)}</li><li>${sourceLink('youthStatement',e.youthLabel)}</li></ul></article><article class="engagement-entry"><h3>${e.eqhiTitle}</h3><p>${e.eqhiText}</p><p>${e.eqhiMonitor}</p><ul class="source-links"><li>${sourceLink('abc',e.abcLabel)}</li><li>${sourceLink('mediaMonitor',e.monitorLabel)}</li><li>${sourceLink('phys',e.physLabel)}</li><li>${sourceLink('tasmania',e.tasLabel)}</li></ul></article></div></section>`;
+ return `<section class="detail-section engagement-section" id="engagement"><p class="eyebrow">${e.eyebrow}</p><h2>${e.title}</h2><p class="engagement-lead">${e.lead}</p>${reportCitations(lang)}<p class="eyebrow engagement-subheading">${e.mediaTitle}</p><div class="engagement-entries"><article class="engagement-entry"><h3>${e.heatTitle}</h3><p>${e.heatCoverage}</p><p>${e.heatContext}</p><p>${e.youthText}</p><ul class="source-links"><li>${sourceLink('guardian',e.guardianLabel)}</li><li>${sourceLink('youthStatement',e.youthLabel)}</li></ul></article>${primaryCareTraining(lang)}<article class="engagement-entry"><h3>${e.eqhiTitle}</h3><p>${e.eqhiText}</p><p>${e.eqhiMonitor}</p><ul class="source-links"><li>${sourceLink('abc',e.abcLabel)}</li><li>${sourceLink('mediaMonitor',e.monitorLabel)}</li><li>${sourceLink('phys',e.physLabel)}</li><li>${sourceLink('tasmania',e.tasLabel)}</li></ul></article></div></section>`;
 }
 function openResearch(lang) {
  const e = engagementCopy[lang];
