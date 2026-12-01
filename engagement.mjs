@@ -1,5 +1,6 @@
 // Public sources supplied by Zhihu Xu; latest citation checked on 1 December 2026.
 export const engagementSources = {
+  aihwHealth: 'https://www.aihw.gov.au/reports/australias-health/natural-environment-and-health',
   nswHeatReport: 'https://www.netzerocommission.nsw.gov.au/sites/default/files/2026-04/NZC-Heat-Stress-Spotlight-Report.pdf#page=41',
   electranetReport: 'https://electranet.com.au/wp-content/uploads/2026/04/NTx-Cilmate-resilience-Regulatory-Case.pdf#page=109',
   guardian: 'https://www.theguardian.com/australia-news/2025/sep/17/heatwaves-caused-more-than-1000-deaths-in-australia-over-four-year-period-study-finds',
@@ -21,6 +22,10 @@ export const engagementCopy = {
     details: 'Report citations, media & code',
     reportCitations: 'Policy & industry report citations',
     mediaTitle: 'Media coverage & public engagement',
+    aihwTitle: 'AIHW · Australia’s health 2026',
+    aihwText: 'My co-first-authored Australian community heatwave mortality study is cited in Natural environment and health, a topic article accompanying Australia’s health 2026 from the Australian Institute of Health and Welfare (AIHW). Its heatwaves section reports the study’s estimated 5% higher mortality risk during heatwaves for the 2016–2019 study period.',
+    aihwLabel: 'Natural environment and health · Heatwaves · 9 July 2026',
+    aihwSummary: 'Heatwave mortality research cited in AIHW’s Australia’s health 2026 topic article, which reports the estimated 5% increase in mortality risk during heatwaves.',
     nswTitle: 'NSW Net Zero Commission · heat stress',
     nswText: 'My co-first-authored community heatwave mortality study is cited in section 3.4 of the NSW Net Zero Commission’s Heat Stress Spotlight Report (April 2026), in its discussion of improving heat-health data collection and impact assessment.',
     nswLabel: 'Heat Stress Spotlight Report · §3.4 · printed p. 24 / PDF p. 41',
@@ -64,6 +69,10 @@ export const engagementCopy = {
     details: '查看报告引用、报道与代码',
     reportCitations: '政策与行业报告引用',
     mediaTitle: '媒体报道与社会传播',
+    aihwTitle: 'AIHW · Australia’s health 2026',
+    aihwText: '我以共同第一作者身份发表的澳大利亚社区热浪死亡研究被澳大利亚卫生与福利研究所（AIHW）《Australia’s health 2026》的配套专题《Natural environment and health》引用。该专题在热浪小节中援引研究结果：在 2016—2019 年研究期间，热浪期间的死亡风险估计增加 5%。',
+    aihwLabel: '《Natural environment and health》· 热浪小节 · 2026 年 7 月 9 日',
+    aihwSummary: '热浪死亡研究被 AIHW《Australia’s health 2026》配套专题引用，并报告了热浪期间死亡风险估计增加 5% 的结果。',
     nswTitle: '新州净零委员会 · 热应激专题报告',
     nswText: '我以共同第一作者身份发表的澳大利亚社区热浪死亡研究被新州净零委员会《热应激专题报告》（2026 年 4 月）第 3.4 节引用，用于讨论改进热健康数据收集与影响评估。',
     nswLabel: '《热应激专题报告》· 第 3.4 节 · 正文第 24 页／PDF 第 41 页',
