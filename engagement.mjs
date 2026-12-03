@@ -1,5 +1,6 @@
-// Public sources supplied by Zhihu Xu; latest citation checked on 1 December 2026.
+// Public sources supplied by Zhihu Xu; latest citation checked on 3 December 2026.
 export const engagementSources = {
+  ambulanceVictoriaReport: 'https://www.parliament.vic.gov.au/4ab3c0/globalassets/tabled-paper-documents/tabled-paper-10700/ambulance-victoria-annual-report-2025-26.pdf#page=15',
   aihwHealth: 'https://www.aihw.gov.au/reports/australias-health/natural-environment-and-health',
   nswHeatReport: 'https://www.netzerocommission.nsw.gov.au/sites/default/files/2026-04/NZC-Heat-Stress-Spotlight-Report.pdf#page=41',
   electranetReport: 'https://electranet.com.au/wp-content/uploads/2026/04/NTx-Cilmate-resilience-Regulatory-Case.pdf#page=109',
@@ -26,6 +27,10 @@ export const engagementCopy = {
     aihwText: 'My co-first-authored Australian community heatwave mortality study is cited in Natural environment and health, a topic article accompanying Australia’s health 2026 from the Australian Institute of Health and Welfare (AIHW). Its heatwaves section reports the study’s estimated 5% higher mortality risk during heatwaves for the 2016–2019 study period.',
     aihwLabel: 'Natural environment and health · Heatwaves · 9 July 2026',
     aihwSummary: 'Heatwave mortality research cited in AIHW’s Australia’s health 2026 topic article, which reports the estimated 5% increase in mortality risk during heatwaves.',
+    avTitle: 'Ambulance Victoria · Annual Report 2025–26',
+    avText: 'Ambulance Victoria’s Annual Report 2025–26 features my first-authored Environmental Research study of power outages, non-optimal temperatures and ambulance attendance risk in a research highlight on printed page 28 (PDF page 15). The report discusses how maintaining power and planning emergency responses can help protect vulnerable communities in extreme heat.',
+    avLabel: 'Annual Report 2025–26 · printed p. 28 / PDF p. 15',
+    avSummary: 'First-authored research on power outages and ambulance attendance featured in Ambulance Victoria’s Annual Report 2025–26, highlighting implications for heat preparedness.',
     nswTitle: 'NSW Net Zero Commission · heat stress',
     nswText: 'My co-first-authored community heatwave mortality study is cited in section 3.4 of the NSW Net Zero Commission’s Heat Stress Spotlight Report (April 2026), in its discussion of improving heat-health data collection and impact assessment.',
     nswLabel: 'Heat Stress Spotlight Report · §3.4 · printed p. 24 / PDF p. 41',
@@ -73,6 +78,10 @@ export const engagementCopy = {
     aihwText: '我以共同第一作者身份发表的澳大利亚社区热浪死亡研究被澳大利亚卫生与福利研究所（AIHW）《Australia’s health 2026》的配套专题《Natural environment and health》引用。该专题在热浪小节中援引研究结果：在 2016—2019 年研究期间，热浪期间的死亡风险估计增加 5%。',
     aihwLabel: '《Natural environment and health》· 热浪小节 · 2026 年 7 月 9 日',
     aihwSummary: '热浪死亡研究被 AIHW《Australia’s health 2026》配套专题引用，并报告了热浪期间死亡风险估计增加 5% 的结果。',
+    avTitle: '维州救护服务局 · 2025–26 年度报告',
+    avText: '我以第一作者身份发表于 Environmental Research 的停电、非适宜温度与救护车出诊风险研究，获维州救护服务局（Ambulance Victoria）《2025–26 年度报告》正文第 28 页（PDF 第 15 页）专题介绍。该专题强调在极端高温期间维持可靠供电、制定有针对性的应急计划对保护脆弱人群的重要性。',
+    avLabel: '《2025–26 年度报告》· 正文第 28 页／PDF 第 15 页',
+    avSummary: '第一作者停电与救护车出诊研究获维州救护服务局《2025–26 年度报告》专题介绍，强调可靠供电及高温应急准备的意义。',
     nswTitle: '新州净零委员会 · 热应激专题报告',
     nswText: '我以共同第一作者身份发表的澳大利亚社区热浪死亡研究被新州净零委员会《热应激专题报告》（2026 年 4 月）第 3.4 节引用，用于讨论改进热健康数据收集与影响评估。',
     nswLabel: '《热应激专题报告》· 第 3.4 节 · 正文第 24 页／PDF 第 41 页',

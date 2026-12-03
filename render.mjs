@@ -50,7 +50,7 @@ function sourceLink(key, label) {
 }
 function reportCitations(lang) {
  const e = engagementCopy[lang];
- return `<div class="report-citations" id="report-citations"><p class="eyebrow">${e.reportCitations}</p><div class="engagement-entries"><article class="engagement-entry" id="aihw-citation"><h3>${e.aihwTitle}</h3><p>${e.aihwText}</p><ul class="source-links"><li>${sourceLink('aihwHealth',e.aihwLabel)}</li></ul></article><article class="engagement-entry"><h3>${e.nswTitle}</h3><p>${e.nswText}</p><ul class="source-links"><li>${sourceLink('nswHeatReport',e.nswLabel)}</li></ul></article><article class="engagement-entry"><h3>${e.electranetTitle}</h3><p>${e.electranetText}</p><ul class="source-links"><li>${sourceLink('electranetReport',e.electranetLabel)}</li></ul></article></div></div>`;
+ return `<div class="report-citations" id="report-citations"><p class="eyebrow">${e.reportCitations}</p><div class="engagement-entries"><article class="engagement-entry" id="aihw-citation"><h3>${e.aihwTitle}</h3><p>${e.aihwText}</p><ul class="source-links"><li>${sourceLink('aihwHealth',e.aihwLabel)}</li></ul></article><article class="engagement-entry" id="ambulance-victoria-citation"><h3>${e.avTitle}</h3><p>${e.avText}</p><ul class="source-links"><li>${sourceLink('ambulanceVictoriaReport',e.avLabel)}</li></ul></article><article class="engagement-entry"><h3>${e.nswTitle}</h3><p>${e.nswText}</p><ul class="source-links"><li>${sourceLink('nswHeatReport',e.nswLabel)}</li></ul></article><article class="engagement-entry"><h3>${e.electranetTitle}</h3><p>${e.electranetText}</p><ul class="source-links"><li>${sourceLink('electranetReport',e.electranetLabel)}</li></ul></article></div></div>`;
 }
 function primaryCareTraining(lang) {
  const e = engagementCopy[lang];
@@ -66,7 +66,7 @@ function openResearch(lang) {
 }
 function engagementPreview(lang, researchUrl) {
  const e = engagementCopy[lang];
- return `<section class="wrap engagement-preview" aria-labelledby="engagement-preview-heading"><div class="section-heading"><div><p class="eyebrow">${e.eyebrow}</p><h2 id="engagement-preview-heading">${e.title}</h2></div><a class="underlined small" href="${researchUrl}#engagement">${e.details}</a></div><div class="engagement-highlights"><article><h3><a href="${researchUrl}#aihw-citation">${e.aihwTitle}</a></h3><p>${e.aihwSummary}</p></article><article><h3><a href="${researchUrl}#report-citations">${e.nswTitle}</a></h3><p>${e.nswSummary}</p></article><article><h3><a href="${researchUrl}#report-citations">${e.electranetTitle}</a></h3><p>${e.electranetSummary}</p></article></div></section>`;
+ return `<section class="wrap engagement-preview" aria-labelledby="engagement-preview-heading"><div class="section-heading"><div><p class="eyebrow">${e.eyebrow}</p><h2 id="engagement-preview-heading">${e.title}</h2></div><a class="underlined small" href="${researchUrl}#engagement">${e.details}</a></div><div class="engagement-highlights"><article><h3><a href="${researchUrl}#aihw-citation">${e.aihwTitle}</a></h3><p>${e.aihwSummary}</p></article><article><h3><a href="${researchUrl}#ambulance-victoria-citation">${e.avTitle}</a></h3><p>${e.avSummary}</p></article><article><h3><a href="${researchUrl}#report-citations">${e.nswTitle}</a></h3><p>${e.nswSummary}</p></article></div></section>`;
 }
 export function renderPage(page='home',lang='en') {
  const t = copy[lang] || copy.en;
