@@ -38,6 +38,8 @@ jobs:
             if artifact_id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq ".artifacts[] | select(.name == \"$ARTIFACT_NAME\") | .id"); then
               if [[ -n "$artifact_id" ]]; then
                 echo "Pages artifact is available: $artifact_id"
+                # The artifact service can lag behind the REST listing.
+                sleep 15
                 exit 0
               fi
             fi
